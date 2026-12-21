@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>WPP</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="ad.size" content="width=300,height=600" />
+    <link rel="stylesheet" href="styles/styles.css" type="text/css" />
+    <link rel="stylesheet" href="styles/responsive.css" type="text/css" />
+    <script src="../gsap.min.js"></script>
+  </head>
+  <body>
+    <hoxton
+      style="display: none"
+      data="%257B%2522name%2522%3A%2522Mastercard%2520EGY%2520-%2520Apple%2520Pay%2520Usage%2520Campaign%2522%2C%2522reportingLabel%2522%3A%2522%257Bcreative%257D_%257Blanguage%257D_%257Bwidth%257Dx%257Bheight%257D%2522%2C%2522adType%2522%3A%2522HTML5%2522%2C%2522adSize%2522%3A%257B%2522width%2522%3A%2522300%2522%2C%2522height%2522%3A%2522600%2522%257D%2C%2522platform%2522%3A%2522generic%2522%2C%2522backupQuality%2522%3A%2522100%2522%2C%2522frame1Copy%2522%3A%257B%2522type%2522%3A%2522text%2522%2C%2522value%2522%3A%2522Pay%2520for%2520your%253Cbr%253Epet%2520essentials%253Cbr%253Eeasily%2520%26%2520safely%253Cbr%253E%253Cspan%253Ewith%2520Mastercard%253C/span%253E%2522%2C%2522editableGroups%2522%3A%255B%2522creative%2522%255D%257D%2C%2522endFrameCopy%2522%3A%257B%2522type%2522%3A%2522text%2522%2C%2522value%2522%3A%2522Earn%2520EGP%2520250%2520back%253Cbr%253Eand%2520get%25205%2520free%253Cbr%253Edeliveries%2520after%253Cbr%253Espending%2520EGP%2520750%253Cbr%253Eon%2520your%2520first%253Cbr%253Einstashop%2520order%2C%253Cbr%253Ewith%2520Apple%2520Pay.%2522%2C%2522editableGroups%2522%3A%255B%2522creative%2522%255D%257D%2C%2522cta%2522%3A%257B%2522type%2522%3A%2522text%2522%2C%2522value%2522%3A%2522Redeem%2520now%2522%2C%2522editableGroups%2522%3A%255B%2522creative%2522%255D%257D%2C%2522css_message%2522%3A%257B%2522type%2522%3A%2522css%2522%2C%2522value%2522%3A%2522%2522%2C%2522editableGroups%2522%3A%255B%2522creative%2522%255D%257D%2C%2522hand%2522%3A%257B%2522type%2522%3A%2522image%2522%2C%2522value%2522%3A%2522images/hand.png%2522%2C%2522editableGroups%2522%3A%255B%2522creative%2522%255D%257D%2C%2522line%2522%3A%257B%2522type%2522%3A%2522image%2522%2C%2522value%2522%3A%2522images/line.png%2522%2C%2522editableGroups%2522%3A%255B%2522creative%2522%255D%257D%2C%2522endBgImg%2522%3A%257B%2522type%2522%3A%2522image%2522%2C%2522value%2522%3A%2522images/dog.jpg%2522%2C%2522editableGroups%2522%3A%255B%2522creative%2522%255D%257D%2C%2522img_logo%2522%3A%257B%2522type%2522%3A%2522image%2522%2C%2522value%2522%3A%2522images/logo.png%2522%2C%2522editableGroups%2522%3A%255B%2522creative%2522%255D%257D%2C%2522partnerLogo%2522%3A%257B%2522type%2522%3A%2522image%2522%2C%2522value%2522%3A%2522images/apple_pay.svg%2522%2C%2522editableGroups%2522%3A%255B%2522creative%2522%255D%257D%2C%2522layoutDesign%2522%3A%257B%2522type%2522%3A%2522text%2522%2C%2522value%2522%3A%2522ltr%2522%2C%2522editableGroups%2522%3A%255B%2522templateLayout%2522%255D%257D%2C%2522css_logo%2522%3A%257B%2522type%2522%3A%2522css%2522%2C%2522value%2522%3A%2522%2522%2C%2522editableGroups%2522%3A%255B%2522creative%2522%255D%257D%2C%2522hoxtonSettings%2522%3A%257B%257D%2C%2522metadata%2522%3A%257B%257D%257D"
+    ></hoxton>
+
+    <div id="loading_content" class="abs full">
+      <div id="img_loading" class="abs"><span id="spinner">-</span></div>
+    </div>
+    <div id="container">
+      <div id="keyline" class="abs full"></div>
+      <div id="background" class="abs full"></div>
+      <div id="exit_btn" class="abs full"></div>
+      <img id="line" class="abs full" src="images/noImage.png" alt="" />
+      <img
+        id="endBgImg"
+        class="abs full hidden"
+        src="images/noImage.png"
+        alt=""
+      />
+      <!-- copy -->
+      <div id="copy_container1" class="copy-container">
+        <div id="frame1Copy" class="rel copy-headline"></div>
+        <!-- <img id="img_logo" class="abs img-logo" src="images/noImage.png" alt=""> -->
+      </div>
+      <!-- logo -->
+      <div id="logo" class="logo abs">
+        <img id="img_logo" class="rel full" src="images/noImage.png" alt="" />
+      </div>
+      <div id="copy_container2" class="copy-container">
+        <div id="endFrameCopy" class="rel copy-headline"></div>
+        <div id="ctaContainer" class="ctaContainer">
+          <div id="cta" class="rel cta hidden"></div>
+        </div>
+      </div>
+      <div id="handHolder" class="">
+        <img id="hand" class="abs hand" src="images/noImage.png" alt="" />
+        <!--?xml version="1.0" encoding="UTF-8"?-->
+        <svg
+          id="tick"
+          xmlns="http://www.w3.org/2000/svg"
+          version="1.1"
+          viewBox="0 0 257.8 257.8"
+          style=""
+        >
+          <!-- Generator: Adobe Illustrator 29.0.1, SVG Export Plug-In . SVG Version: 2.1.0 Build 192)  -->
+          <defs>
+            <style>
+              .st0 {
+                fill: none;
+                stroke: #2b7abb;
+                stroke-miterlimit: 10;
+                stroke-width: 15px;
+              }
+            </style>
+          </defs>
+          <path
+            class="st0 tick_0"
+            d="M7.5,128.9A121.4,121.4 0,1,1 250.3,128.9A121.4,121.4 0,1,1 7.5,128.9"
+          ></path>
+          <path
+            class="st0 tick_1"
+            d="M73.3,136.3L115.5,178.9L183.1,81.1"
+          ></path>
+          <style data-made-with="vivus-instant">
+            .tick_0 {
+              stroke-dasharray: 763 765;
+              stroke-dashoffset: 764;
+            }
+            .tick_1 {
+              stroke-dasharray: 179 181;
+              stroke-dashoffset: 180;
+            }
+            @keyframes tick_draw {
+              100% {
+                stroke-dashoffset: 0;
+              }
+            }
+            @keyframes tick_fade {
+              0% {
+                stroke-opacity: 1;
+              }
+              92.3076923076923% {
+                stroke-opacity: 1;
+              }
+              100% {
+                stroke-opacity: 0;
+              }
+            }
+          </style>
+        </svg>
+        <div id="overlay"></div>
+      </div>
+      <img id="partnerLogo" class="abs full" src="images/noImage.png" alt="" />
+      <div id="legal" class="rel legal"></div>
+      <img
+        id="guide"
+        style="
+          opacity: 0.5;
+          width: 100%;
+          height: 100%;
+          position: absolute;
+          top: 0;
+          left: 0;
+          filter: invert(100%);
+        "
+      />
+    </div>
+    <!-- js files -->
+    <script type="text/javascript" src="js/hoxton-v5.js"></script>
+    <script type="text/javascript" src="js/creative.js"></script>
+    <script type="text/javascript" src="js/setDynamicContent.js"></script>
+    <script type="text/javascript" src="js/updateContent.js"></script>
+    <script src="../preview.js"></script>
+  </body>
+</html>

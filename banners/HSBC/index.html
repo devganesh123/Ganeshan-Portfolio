@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>WPP</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="ad.size" content="width=300,height=600" />
+    <link rel="stylesheet" href="styles/styles.css" type="text/css" />
+    <link rel="stylesheet" href="styles/responsive.css" type="text/css" />
+    <script src="../gsap.min.js"></script>
+    <style>
+      body {
+        padding: 0;
+        margin: 0;
+      }
+
+      #container {
+        display: none;
+      }
+
+      #loading_content {
+        width: 100%;
+        height: 100%;
+        background: #fff;
+        position: absolute;
+        border: 1px solid #e5e5e5;
+        box-sizing: border-box;
+      }
+
+      #img_loading {
+        transform: translate(-50%, -50%);
+        top: 50%;
+        left: 50%;
+        position: absolute;
+        width: 10px;
+        height: 13px;
+      }
+
+      #spinner {
+        animation: 1s linear infinite loadingAnim;
+        transform-origin: 50% 50%;
+        font-size: 15px;
+        line-height: 10px;
+        position: absolute;
+        border: 1px solid #aaa;
+        color: #aaa;
+        border-radius: 100%;
+        width: 10px;
+        height: 10px;
+      }
+
+      @keyframes loadingAnim {
+        from {
+          transform: rotate(0);
+        }
+
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <hoxton
+      style="display: none"
+      data="%257B%2522name%2522%3A%2522HSBC%2520Premier%2520Incentives%2520Feb%25202026%2520-%2520Display%2520Animated%2522%2C%2522reportingLabel%2522%3A%2522%257BMessage%257D_%257Blanguage%257D_%257Bwidth%257Dx%257Bheight%257D%2522%2C%2522adType%2522%3A%2522HTML5%2522%2C%2522adSize%2522%3A%257B%2522width%2522%3A%2522300%2522%2C%2522height%2522%3A%2522600%2522%257D%2C%2522platform%2522%3A%2522generic%2522%2C%2522backupQuality%2522%3A%252280%2522%2C%2522frme1Copy%2522%3A%257B%2522type%2522%3A%2522text%2522%2C%2522value%2522%3A%2522Everything%25E2%2580%2599s%2520Premier%253Cbr%253Ewhen%2520life%2520is%2520%253Cspan%253E%25C2%25A3250%253C/span%253E%253Cbr%253E%253Cspan%253Emore%2520rewarding%253C/span%253E%2522%2C%2522editableGroups%2522%3A%255B%2522Message%2522%255D%257D%2C%2522frme2Copy%2522%3A%257B%2522type%2522%3A%2522text%2522%2C%2522value%2522%3A%2522%253Cspan%253EGet%2520%25C2%25A3250%253C/span%253E%2520when%253Cbr%253Eyou%2520open%2520an%2520HSBC%253Cbr%253EPremier%2520Bank%2520Account%2522%2C%2522editableGroups%2522%3A%255B%2522Message%2522%255D%257D%2C%2522frme2TagCopy%2522%3A%257B%2522type%2522%3A%2522text%2522%2C%2522value%2522%3A%2522Financial%2520eligibility%2520applies*%2522%2C%2522editableGroups%2522%3A%255B%2522Message%2522%255D%257D%2C%2522hsbcPremier%2522%3A%257B%2522type%2522%3A%2522text%2522%2C%2522value%2522%3A%2522%253Cp%253EHSBC%2520Premier%253C/p%253E%253Cbr%253E%253Cspan%253EWealth%253C/span%253E%253Cspan%253EHealth%253C/span%253E%253Cspan%253ETravel%253C/span%253E%253Cspan%253EInternational%253C/span%253E%2522%2C%2522editableGroups%2522%3A%255B%2522Message%2522%255D%257D%2C%2522css_message%2522%3A%257B%2522type%2522%3A%2522css%2522%2C%2522value%2522%3A%2522%2522%2C%2522editableGroups%2522%3A%255B%2522Message%2522%255D%257D%2C%2522card%2522%3A%257B%2522type%2522%3A%2522image%2522%2C%2522value%2522%3A%2522images/card.png%2522%2C%2522editableGroups%2522%3A%255B%2522Message%2522%255D%257D%2C%2522logoWhite%2522%3A%257B%2522type%2522%3A%2522image%2522%2C%2522value%2522%3A%2522images/logo_white.svg%2522%2C%2522editableGroups%2522%3A%255B%2522Brand%2522%255D%257D%2C%2522badge%2522%3A%257B%2522type%2522%3A%2522image%2522%2C%2522value%2522%3A%2522images/badge.png%2522%2C%2522editableGroups%2522%3A%255B%2522Brand%2522%255D%257D%2C%2522lines%2522%3A%257B%2522type%2522%3A%2522image%2522%2C%2522value%2522%3A%2522images/hex_lines.png%2522%2C%2522editableGroups%2522%3A%255B%2522Brand%2522%255D%257D%2C%2522css_logo%2522%3A%257B%2522type%2522%3A%2522css%2522%2C%2522value%2522%3A%2522%2522%2C%2522editableGroups%2522%3A%255B%2522Brand%2522%255D%257D%2C%2522cta%2522%3A%257B%2522type%2522%3A%2522text%2522%2C%2522value%2522%3A%2522Apply%2520now%2522%2C%2522editableGroups%2522%3A%255B%2522Cta%2522%255D%257D%2C%2522cta_css%2522%3A%257B%2522type%2522%3A%2522css%2522%2C%2522value%2522%3A%2522%2522%2C%2522editableGroups%2522%3A%255B%2522Cta%2522%255D%257D%2C%2522legal%2522%3A%257B%2522type%2522%3A%2522text%2522%2C%2522value%2522%3A%2522%253Cstart%253E*%253C/start%253EComplete%2520a%2520full%2520switch%2520with%2520a%2520%25C2%25A3100k+%2520salary%2520or%2520transfer%2520%25C2%25A3100k+%2520savings%2520/%2520investments.%25C2%25A0New%2520customers%2520only%2520%28no%2520HSBC%2520/%2520first%2520direct%2520current%2520account%2520since%25201%2520Jan%25202023%29.%2520%25C2%25A3250%2520paid%2520within%252070%2520days.%2520Eligibility%2520and%2520T%26Cs%2520apply.%2522%2C%2522editableGroups%2522%3A%255B%2522Message%2522%255D%257D%2C%2522hoxtonSettings%2522%3A%257B%257D%2C%2522metadata%2522%3A%257B%257D%257D"
+    ></hoxton>
+    <div id="loading_content" class="abs full">
+      <div id="img_loading" class="abs">
+        <span id="spinner">-</span>
+      </div>
+    </div>
+    <div id="container">
+      <div id="keyline" class="abs full"></div>
+      <div id="background" class="abs full"></div>
+      <div id="exit_btn" class="abs full"></div>
+      <img id="lines" class="abs" alt="" />
+      <img id="lines_flip" class="abs" alt="" />
+      <div id="glow" class="abs hidden"></div>
+      <div id="overlay1" class="abs"></div>
+      <div id="overlay2" class="abs"></div>
+      <!-- product on bg -->
+      <div id="card_cont" class="abs hidden">
+        <img id="card" class="abs full" src="images/noImage.png" alt="" />
+        <div id="shine" class="abs"></div>
+      </div>
+      <!-- copy -->
+      <div id="copy_container1" class="copy-container">
+        <div id="frme1Copy" class="rel copy copy-col-white"></div>
+      </div>
+      <div id="copy_container2" class="copy-container">
+        <div id="frme2Copy" class="rel copy copy-col-white"></div>
+        <div id="frme2TagCopy" class="rel copy copy-col-white"></div>
+        <div id="cta" class="rel copy copy-col-white hidden"></div>
+      </div>
+      <div id="hsbcPremier" class="abs copy copy-col-white hidden"></div>
+      <div id="legal" class="abs copy copy-col-white hidden"></div>
+      <!-- logo -->
+      <img id="logoWhite" class="abs img-logo" alt="" />
+      <img id="badge" class="abs hidden" alt="" />
+      <!-- <img src="ref.jpg" style="opacity: 0.5; position: absolute; left: 0; top: 0; width: 100%; height: auto; opacity: 0.5; filter: invert(1);"> -->
+    </div>
+    <!-- js files -->
+    <script type="text/javascript" src="js/hoxton-v5.js"></script>
+    <script type="text/javascript" src="js/checkFontsLoaded.js"></script>
+    <script type="text/javascript" src="js/creative.js"></script>
+    <script type="text/javascript" src="js/setDynamicContent.js"></script>
+    <script type="text/javascript" src="js/updateContent.js"></script>
+    <script src="../preview.js"></script>
+  </body>
+</html>

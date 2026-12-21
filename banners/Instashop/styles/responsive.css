@@ -1,0 +1,356 @@
+/*********** RESPONSIVE MEDIA QUERIES *********
+
+/* 970x250 */
+@media screen and (min-width: 960px) and (max-width: 980px) and (min-height: 240px) and (max-height: 260px) {
+
+    .copy-container {
+        left: 9px;
+        top: 63px;
+    }
+
+
+    .copy-headline {
+        font-size: 28.3px;
+    }
+
+
+    #partnerLogo {
+        width: 59px;
+        height: auto;
+        top: auto;
+        bottom: 23px;
+        left: 32px;
+    }
+
+
+    .graphSvg {
+        transform: translate(590px, -300px) scale(1.5) rotate(5.5deg);
+    }
+
+    #endFrameCopy {
+        margin-left: 0px;
+        font-size: 23.3px;
+        line-height: 1.22;
+        letter-spacing: 0.24px;
+    }
+
+
+    .ctaContainer {
+        margin-top: 23px;
+    }
+
+    #handHolder {
+        position: absolute;
+        width: 510px;
+        height: 435px;
+        left: 734px;
+        top: 4px;
+        transform: translate(310px, 310px) rotate(45deg);
+    }
+
+    #tick {
+        transform: translate(-159px, -129px) scale(0.042);
+    }
+
+    #overlay {
+        width: 30px;
+        height: 10px;
+        top: 140px;
+        left: 83px;
+    }
+
+
+    .rtl{
+        #handHolder {
+            width: 511px;
+            left: -273px;
+            top: 5px;
+            transform: translate(-310px, 310px) rotate(-45deg);
+        }
+        #tick {
+            transform: translate(158px, -130px) scale(0.042);
+        }
+        #overlay {
+            top: 140px;
+            left: auto;
+            right: 83px;
+        }
+        .copy-container {
+            left: auto;
+            right:0px;
+            top: 56px;
+            padding: 31px;
+        }
+        .copy-headline,.cta {
+            line-height: 1.214;
+            letter-spacing: 0.3px;
+        }
+        #copy_container2{
+            top: 55px;
+        }
+        .ctaContainer{
+            text-align: right;
+        }
+        #endFrameCopy {
+            line-height: 1.17;
+        }
+        #partnerLogo{
+            bottom: 23px;
+            left: auto;
+            right: 32px;
+        }
+        .ctaContainer{
+            margin-top: 20px;
+            right: 2px;
+        }
+        .cta{
+            padding: 5px 16px;
+        }
+    }
+}
+
+
+/* 300x250 */
+@media screen and (min-width: 290px) and (max-width: 310px) and (min-height: 240px) and (max-height: 260px) {
+
+    .copy-container {
+        left: -2px;
+        top: 37px;
+    }
+
+    .copy-headline {
+        font-size: 18.5px;
+        line-height: 1.22;
+    }
+
+    #partnerLogo {
+        width: 39px;
+        height: auto;
+        top: auto;
+        bottom: 37px;
+        left: 21px;
+    }
+
+    #handHolder {
+        position: absolute;
+        width: 334px;
+        height: 380px;
+        left: 160px;
+        top: 36px;
+        transform: translate(350px, 310px) rotate(45deg);
+    }
+
+    #tick {
+        transform: translate(-104px, -85px) scale(0.04);
+    }
+
+    .graphSvg {
+        transform: translate(28px, -242px) scale(1.2) rotate(2deg);
+    }
+
+    #endFrameCopy {
+        margin-top: 1px;
+        margin-left: 0px;
+        font-size: 12.9px;
+        letter-spacing: 0.1px;
+    }
+
+    .ctaContainer {
+        margin-top: 27px;
+        text-align: center;
+    }
+
+    .cta {
+        padding: 3.4px 9.5px;
+        font-size: 12.7px;
+        margin-left: -19px;
+        text-align: center;
+    }
+
+    #overlay {
+        width: 20px;
+        height: 8px;
+        top: 90px;
+        left: 53px;
+    }
+
+    .rtl {
+        #line {
+            transform: rotateY(180deg);
+        }
+
+        #handHolder {
+            left: -192px;
+            transform: translate(-310px, 310px) rotate(-45deg);
+        }
+
+        #tick {
+            transform: translate(103px, -85px) scale(0.042);
+        }
+
+        #overlay {
+            top: 90px;
+            left: auto;
+            right: 53px;
+        }
+
+        .copy-container {
+            left: auto;
+            right: 0;
+            top: 42px;
+            padding: 19px;
+        }
+
+        .copy-headline,
+        .cta {
+            line-height: 1.214;
+            letter-spacing: 0.3px;
+        }
+
+        #copy_container2 {
+            top: 41px;
+        }
+
+        .ctaContainer {
+            text-align: right;
+        }
+
+        #endFrameCopy {
+            line-height: 1.192;
+        }
+
+        #partnerLogo {
+            bottom: 37px;
+            left: auto;
+            right: 20px;
+        }
+
+        .ctaContainer {
+            margin-top: 40px;
+            right: 2px;
+        }
+
+        .cta {
+            padding: 4px 14px;
+        }
+    }
+
+}
+
+
+/* 320x480 */
+@media screen and (min-width: 310px) and (max-width: 330px) and (min-height: 470px) and (max-height: 490px) {
+
+    #partnerLogo {
+        width: 63px;
+        height: auto;
+        top: auto;
+        bottom: 19px;
+        left: 23px;
+    }
+
+    .copy-container {
+        left: 0px;
+        top: 63px;
+        letter-spacing: -0.2px;
+    }
+
+
+
+    #handHolder {
+        position: absolute;
+        width: 288px;
+        height: 400px;
+        left: 182px;
+        top: 244px;
+        transform: translate(350px, 310px) rotate(45deg);
+    }
+
+    #tick {
+        position: absolute;
+        transform: translate(-90px, -73px) scale(0.042);
+        background: #f1f2f9;
+    }
+
+    #endFrameCopy {
+        margin-top: 56px;
+        line-height: 1.20;
+        letter-spacing: 0.1px;
+        font-size: 20px;
+        margin-left: 3px;
+    }
+
+    .ctaContainer {
+        margin-top: 214px;
+    }
+
+
+    .cta {
+        padding: 4px 11px;
+        font-size: 16px;
+        margin-left: 1px;
+    }
+
+    #endFrameCopy {
+        margin-top: 2px;
+        margin-left: 1px;
+    }
+
+    .graphSvg {
+        transform: translate(-2%, -20%) scale(1.25) rotate(2deg);
+    }
+
+    #overlay {
+        position: absolute;
+        width: 16px;
+        height: 8px;
+        top: 78px;
+        left: 47px;
+        background: #f1f2f9;
+    }
+
+    .rtl{
+        #handHolder {
+            left: -149px;
+            transform: translate(-310px, 310px) rotate(-45deg);
+        }
+        #tick {
+            transform: translate(89px, -73px) scale(0.042);
+        }
+        #overlay {
+           top: 78px;
+            left: auto;
+            right: 47px;
+        }
+        .copy-container {
+            left: auto;
+            right:0px;
+            top: 64px;
+            padding: 23px;
+        }
+        .copy-headline,.cta {
+            line-height: 1.214;
+            letter-spacing: 0.3px;
+        }
+        #copy_container2{
+            top: 62px;
+        }
+        .ctaContainer{
+            text-align: right;
+        }
+        #endFrameCopy {
+            line-height: 1.13;
+        }
+        #partnerLogo{
+            bottom: 19px;
+            left: auto;
+            right: 23px;
+        }
+        .ctaContainer{
+            margin-top: 213px;
+        }
+        .cta{
+            padding: 5px 17px;
+        }
+    }
+}
